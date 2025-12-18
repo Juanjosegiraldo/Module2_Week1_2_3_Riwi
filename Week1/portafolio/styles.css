@@ -1,0 +1,161 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base page background */
+body {
+  background-color: #f9f9f9;
+}
+
+/* Shared header styles for both pages */
+header {
+  background: rgb(88, 135, 236);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.9rem;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+nav {
+  margin-top: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.8rem 1rem;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Main content container */
+main {
+  max-width: 1024px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Generic section card */
+section {
+  background: white;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Pet gallery card */
+.galeria-mascotas article {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+/* Pet gallery images */
+.galeria-mascotas img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Section titles */
+section h2 {
+  color: #667eea;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+/* Contact form layout */
+#contacto form {
+  display: block;
+}
+
+/* Contact field labels */
+#contacto label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Contact text inputs and textarea */
+#contacto input,
+#contacto textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Contact fields focus state */
+#contacto input:focus,
+#contacto textarea:focus {
+  outline: 2px solid #667eea;
+  border-color: #667eea;
+}
+
+/* Contact submit button */
+#contacto button {
+  padding: 0.75rem 1.4rem;
+  background-color: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+#contacto button:hover {
+  background-color: #4f46e5;
+}
+
+/* Default list spacing */
+ul, ol {
+  margin-left: 2rem;
+  margin-top: 1rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+form {
+  margin-top: 1rem;
+}
+
+/* Shared footer styles */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+h3 {
+  margin-left: 0.5rem;
+  margin-bottom: 0.5rem;
+}

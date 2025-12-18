@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Basic metadata and responsive viewport -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Main page title -->
+  <title>Portafolio - Página principal</title>
+  <!-- Global styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site header with main navigation -->
+  <header>
+    <h1>Mi portafolio</h1>
+    <p>Bienvenido — Autor: Juan Jose Giraldo Muñoz</p>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="mascotas.html">Mascotas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- About section -->
+    <section>
+      <h2>Sobre mí</h2>
+      <p>Soy coder de RIWI, me gusta la programación y la tecnología.</p>
+    </section>
+
+    <!-- Projects links section -->
+    <section>
+      <h2>Proyectos destacados</h2>
+      <ul>
+        <li><a href="https://github.com/Juanjosegiraldo/Module1_Week1_2_3_Riwi" target="_blank" rel="noopener noreferrer">Proyecto 1</a></li>
+        <li><a href="https://github.com/Juanjosegiraldo/BioDetectAI" target="_blank" rel="noopener noreferrer">Proyecto 2</a></li>
+      </ul>
+    </section>
+
+    <!-- Contact form section -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes dudas o propuestas? Envíame un mensaje.</p>
+      <!-- Basic contact form (no backend submission) -->
+      <form>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+        <br>
+
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required>
+        <br>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame en qué puedo ayudarte" required></textarea>
+        <br>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Juan Jose Giraldo Muñoz</p>
+  </footer>
+</body>
+</html>

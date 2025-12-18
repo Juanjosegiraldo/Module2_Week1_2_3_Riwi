@@ -1,0 +1,290 @@
+/* ========================================================================== */
+/* 1. Reset                                                                   */
+/* ========================================================================== */
+/* Global CSS reset: removes default margins/padding and sets box-sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================================================================== */
+/* 2. Base styles: general typography, body and generic HTML elements         */
+/* ========================================================================== */
+/* Global page background color */
+body {
+  background-color: #f9f9f9;
+}
+
+/* Base spacing for level-3 headings */
+h3 {
+  margin-left: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Default margins for ordered and unordered lists */
+ul,
+ol {
+  margin-left: 2rem;
+  margin-top: 1rem;
+}
+
+/* Vertical spacing between list items */
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Top margin separating forms from previous content */
+form {
+  margin-top: 1rem;
+}
+
+/* ========================================================================== */
+/* 3. Layout: header & navigation (main header and menu)                      */
+/* ========================================================================== */
+/* Main site header container */
+header {
+  background: rgb(88, 135, 236);
+  color: white;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Main title inside the header */
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.9rem;
+}
+
+/* Subtitle or description text inside the header */
+header p {
+  font-size: 1.1rem;
+}
+
+/* Navigation bar container */
+nav {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+/* Navigation links */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.8rem 1rem;
+  transition: background-color 0.3s;
+}
+
+/* Hover state for navigation links */
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ========================================================================== */
+/* 4. Layout: main grid & sections (main container and sections)              */
+/* ========================================================================== */
+/* Main content container: centered grid layout with max-width constraint */
+main {
+  max-width: 1024px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 2rem;
+  /* Single column layout by default (mobile-first) */
+  grid-template-areas:
+    "sobre"
+    "proyectos"
+    "contacto";
+}
+
+/* "Sobre mí" section area in the main grid */
+.sobre {
+  grid-area: sobre;
+}
+
+/* "Proyectos" section area in the main grid */
+.proyectos {
+  grid-area: proyectos;
+}
+
+/* "Contacto" section area in the main grid */
+.contacto {
+  grid-area: contacto;
+}
+
+/* Base card style for all sections */
+section {
+  background: white;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* ========================================================================== */
+/* 5. Components: titles, cards, forms, footer (reusable components)          */
+/* ========================================================================== */
+/* Section headings */
+section h2 {
+  color: #667eea;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+/* Heading inside pets gallery */
+.galeria-mascotas h2 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Pets gallery: default layout with Flexbox (mobile / tablet) */
+.galeria-mascotas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Single pet card inside the pet gallery */
+.galeria-mascotas article {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  flex: 1 1 260px;
+  max-width: 320px;
+}
+
+/* Images inside the pet gallery */
+.galeria-mascotas img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Projects list displayed as a responsive grid of cards */
+.proyectos ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Single project card */
+.proyectos li {
+  margin: 0;
+  background: #eef2ff;
+  border: 1px solid #d9e0ff;
+  border-radius: 10px;
+  padding: 1.25rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Project link inside each card */
+.proyectos a {
+  color: #3b4cc0;
+  font-weight: 600;
+}
+
+/* Contact form container */
+#contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Labels for contact form fields */
+#contacto label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Input fields and textarea in the contact form */
+#contacto input,
+#contacto textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Focus state for contact form fields */
+#contacto input:focus,
+#contacto textarea:focus {
+  outline: 2px solid #667eea;
+  border-color: #667eea;
+}
+
+/* Submit button in the contact form */
+#contacto button {
+  padding: 0.75rem 1.4rem;
+  background-color: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+/* Hover state for the contact form button */
+#contacto button:hover {
+  background-color: #4f46e5;
+}
+
+/* Site footer container */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+}
+
+/* Footer text paragraph */
+footer p {
+  margin: 0;
+}
+
+/* ========================================================================== */
+/* 6. Media queries: responsive adjustments                                   */
+/* ========================================================================== */
+/* Breakpoint: tablets and desktop screens (900px and above) */
+@media (min-width: 900px) {
+  /* Home page: two-column grid layout for main sections */
+  .home main {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "sobre sobre"
+      "proyectos contacto";
+  }
+
+  /* Pets gallery: switches from Flexbox to 3-column Grid layout */
+  .galeria-mascotas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    max-width: 1024px;
+    margin: 0 auto;
+  }
+
+  /* Gallery heading: spans all grid columns for full-width display */
+  .galeria-mascotas h2 {
+    grid-column: 1 / -1;
+  }
+}
